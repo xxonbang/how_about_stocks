@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-04T23:38:16.827008",
+  "generated_at": "2026-12-05T05:38:52.797670",
   "korea": {
     "count": 3366,
     "stocks": [
@@ -20203,7 +20203,7 @@
     ]
   },
   "us": {
-    "count": 31161,
+    "count": 31157,
     "stocks": [
       {
         "code": "TRMD",
@@ -238123,20 +238123,6 @@
         "type": "Common Stock"
       },
       {
-        "code": "CCHH",
-        "name": "CCHH",
-        "market": "NASDAQ",
-        "country": "US",
-        "type": "Common Stock"
-      },
-      {
-        "code": "OXLCZ",
-        "name": "OXLCZ",
-        "market": "NASDAQ",
-        "country": "US",
-        "type": "Common Stock"
-      },
-      {
         "code": "I",
         "name": "I",
         "market": "NYSE",
@@ -238242,20 +238228,6 @@
         "type": "Common Stock"
       },
       {
-        "code": "KCA",
-        "name": "KCA",
-        "market": "NYSE",
-        "country": "US",
-        "type": "Common Stock"
-      },
-      {
-        "code": "KCAC",
-        "name": "KCAC",
-        "market": "NYSE",
-        "country": "US",
-        "type": "Common Stock"
-      },
-      {
         "code": "MER",
         "name": "MER",
         "market": "NYSE",
@@ -238334,5 +238306,5 @@
       }
     ]
   },
-  "total": 34527
+  "total": 34523
 }
