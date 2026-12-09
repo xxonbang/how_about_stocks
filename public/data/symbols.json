@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-09T02:15:21.400444",
+  "generated_at": "2026-12-09T09:00:49.423412",
   "korea": {
     "count": 3365,
     "stocks": [
@@ -15191,20 +15191,14 @@
         "country": "KR"
       },
       {
-        "code": "148020",
-        "name": "RISE 200",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "455890",
         "name": "RISE 머니마켓액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "233740",
-        "name": "KODEX 코스닥150레버리지",
+        "code": "148020",
+        "name": "RISE 200",
         "market": "ETF",
         "country": "KR"
       },
@@ -15217,6 +15211,12 @@
       {
         "code": "273130",
         "name": "KODEX 종합채권(AA-이상)액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "233740",
+        "name": "KODEX 코스닥150레버리지",
         "market": "ETF",
         "country": "KR"
       },
@@ -15335,14 +15335,14 @@
         "country": "KR"
       },
       {
-        "code": "305720",
-        "name": "KODEX 2차전지산업",
+        "code": "441640",
+        "name": "KODEX 미국배당커버드콜액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "441640",
-        "name": "KODEX 미국배당커버드콜액티브",
+        "code": "305720",
+        "name": "KODEX 2차전지산업",
         "market": "ETF",
         "country": "KR"
       },
@@ -15503,12 +15503,6 @@
         "country": "KR"
       },
       {
-        "code": "445290",
-        "name": "KODEX 로봇액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "402970",
         "name": "ACE 미국배당다우존스",
         "market": "ETF",
@@ -15517,6 +15511,12 @@
       {
         "code": "479520",
         "name": "RISE KOFR금리액티브(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "445290",
+        "name": "KODEX 로봇액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -15551,8 +15551,8 @@
         "country": "KR"
       },
       {
-        "code": "466920",
-        "name": "SOL 조선TOP3플러스",
+        "code": "466940",
+        "name": "TIGER 은행고배당플러스TOP10",
         "market": "ETF",
         "country": "KR"
       },
@@ -15563,8 +15563,8 @@
         "country": "KR"
       },
       {
-        "code": "466940",
-        "name": "TIGER 은행고배당플러스TOP10",
+        "code": "466920",
+        "name": "SOL 조선TOP3플러스",
         "market": "ETF",
         "country": "KR"
       },
@@ -15617,26 +15617,26 @@
         "country": "KR"
       },
       {
-        "code": "237350",
-        "name": "KODEX 코스피100",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "479080",
         "name": "1Q 머니마켓액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "315930",
-        "name": "KODEX Top5PlusTR",
+        "code": "237350",
+        "name": "KODEX 코스피100",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "272580",
         "name": "TIGER 단기채권액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "315930",
+        "name": "KODEX Top5PlusTR",
         "market": "ETF",
         "country": "KR"
       },
@@ -15683,12 +15683,6 @@
         "country": "KR"
       },
       {
-        "code": "462330",
-        "name": "KODEX 2차전지산업레버리지",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "458760",
         "name": "TIGER 미국배당다우존스타겟커버드콜2호",
         "market": "ETF",
@@ -15701,20 +15695,26 @@
         "country": "KR"
       },
       {
-        "code": "364980",
-        "name": "TIGER 2차전지TOP10",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "482730",
         "name": "TIGER 미국S&P500타겟데일리커버드콜",
         "market": "ETF",
         "country": "KR"
       },
       {
+        "code": "364980",
+        "name": "TIGER 2차전지TOP10",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "441800",
         "name": "TIME Korea플러스배당액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "462330",
+        "name": "KODEX 2차전지산업레버리지",
         "market": "ETF",
         "country": "KR"
       },
@@ -15743,14 +15743,14 @@
         "country": "KR"
       },
       {
-        "code": "494310",
-        "name": "KODEX 반도체레버리지",
+        "code": "069660",
+        "name": "KIWOOM 200",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "069660",
-        "name": "KIWOOM 200",
+        "code": "494310",
+        "name": "KODEX 반도체레버리지",
         "market": "ETF",
         "country": "KR"
       },
@@ -15779,12 +15779,6 @@
         "country": "KR"
       },
       {
-        "code": "490590",
-        "name": "RISE 미국AI밸류체인데일리고정커버드콜",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "251600",
         "name": "PLUS 고배당주채권혼합",
         "market": "ETF",
@@ -15793,6 +15787,12 @@
       {
         "code": "365780",
         "name": "ACE 국고채10년",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "490590",
+        "name": "RISE 미국AI밸류체인데일리고정커버드콜",
         "market": "ETF",
         "country": "KR"
       },
@@ -15809,14 +15809,14 @@
         "country": "KR"
       },
       {
-        "code": "449190",
-        "name": "KODEX 미국나스닥100(H)",
+        "code": "471230",
+        "name": "KODEX 국고채10년액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "471230",
-        "name": "KODEX 국고채10년액티브",
+        "code": "449190",
+        "name": "KODEX 미국나스닥100(H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -15875,14 +15875,14 @@
         "country": "KR"
       },
       {
-        "code": "495850",
-        "name": "KODEX 코리아밸류업",
+        "code": "490490",
+        "name": "SOL 미국배당미국채혼합50",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "490490",
-        "name": "SOL 미국배당미국채혼합50",
+        "code": "495850",
+        "name": "KODEX 코리아밸류업",
         "market": "ETF",
         "country": "KR"
       },
@@ -15893,8 +15893,8 @@
         "country": "KR"
       },
       {
-        "code": "367760",
-        "name": "RISE 네트워크인프라",
+        "code": "438330",
+        "name": "TIGER 우량회사채액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -15905,8 +15905,8 @@
         "country": "KR"
       },
       {
-        "code": "438330",
-        "name": "TIGER 우량회사채액티브",
+        "code": "367760",
+        "name": "RISE 네트워크인프라",
         "market": "ETF",
         "country": "KR"
       },
@@ -15935,20 +15935,14 @@
         "country": "KR"
       },
       {
-        "code": "471990",
-        "name": "KODEX AI반도체핵심장비",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "277630",
         "name": "TIGER 코스피",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "488080",
-        "name": "TIGER 반도체TOP10레버리지",
+        "code": "471990",
+        "name": "KODEX AI반도체핵심장비",
         "market": "ETF",
         "country": "KR"
       },
@@ -15965,6 +15959,12 @@
         "country": "KR"
       },
       {
+        "code": "488080",
+        "name": "TIGER 반도체TOP10레버리지",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "439860",
         "name": "KODEX ESG종합채권(A-이상)액티브",
         "market": "ETF",
@@ -15977,14 +15977,14 @@
         "country": "KR"
       },
       {
-        "code": "466950",
-        "name": "TIGER 글로벌AI액티브",
+        "code": "385560",
+        "name": "RISE KIS국고채30년Enhanced",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "385560",
-        "name": "RISE KIS국고채30년Enhanced",
+        "code": "466950",
+        "name": "TIGER 글로벌AI액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -15995,14 +15995,14 @@
         "country": "KR"
       },
       {
-        "code": "315960",
-        "name": "RISE 대형고배당10TR",
+        "code": "148070",
+        "name": "KIWOOM 국고채10년",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "148070",
-        "name": "KIWOOM 국고채10년",
+        "code": "315960",
+        "name": "RISE 대형고배당10TR",
         "market": "ETF",
         "country": "KR"
       },
@@ -16019,14 +16019,14 @@
         "country": "KR"
       },
       {
-        "code": "444200",
-        "name": "SOL 코리아메가테크액티브",
+        "code": "480260",
+        "name": "TIGER 27-04회사채(A+이상)액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "480260",
-        "name": "TIGER 27-04회사채(A+이상)액티브",
+        "code": "444200",
+        "name": "SOL 코리아메가테크액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -16049,8 +16049,8 @@
         "country": "KR"
       },
       {
-        "code": "463250",
-        "name": "TIGER K방산&우주",
+        "code": "279530",
+        "name": "KODEX 고배당주",
         "market": "ETF",
         "country": "KR"
       },
@@ -16061,26 +16061,20 @@
         "country": "KR"
       },
       {
-        "code": "483280",
-        "name": "KODEX 미국AI테크TOP10타겟커버드콜",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "279530",
-        "name": "KODEX 고배당주",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "453810",
         "name": "KODEX 인도Nifty50",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "474220",
-        "name": "TIGER 미국테크TOP10타겟커버드콜",
+        "code": "463250",
+        "name": "TIGER K방산&우주",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "483280",
+        "name": "KODEX 미국AI테크TOP10타겟커버드콜",
         "market": "ETF",
         "country": "KR"
       },
@@ -16097,6 +16091,12 @@
         "country": "KR"
       },
       {
+        "code": "474220",
+        "name": "TIGER 미국테크TOP10타겟커버드콜",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "451060",
         "name": "1Q 200액티브",
         "market": "ETF",
@@ -16109,26 +16109,20 @@
         "country": "KR"
       },
       {
-        "code": "462900",
-        "name": "KoAct 바이오헬스케어액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "442570",
         "name": "RISE TDF2050액티브 적격",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "497880",
-        "name": "SOL CD금리&머니마켓액티브",
+        "code": "462900",
+        "name": "KoAct 바이오헬스케어액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "472170",
-        "name": "TIGER 미국테크TOP10채권혼합",
+        "code": "497880",
+        "name": "SOL CD금리&머니마켓액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -16141,6 +16135,12 @@
       {
         "code": "245710",
         "name": "ACE 베트남VN30(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "472170",
+        "name": "TIGER 미국테크TOP10채권혼합",
         "market": "ETF",
         "country": "KR"
       },
@@ -16187,20 +16187,14 @@
         "country": "KR"
       },
       {
-        "code": "270810",
-        "name": "RISE 코스닥150",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "423920",
-        "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "273140",
         "name": "KODEX 단기변동금리부채권액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "270810",
+        "name": "RISE 코스닥150",
         "market": "ETF",
         "country": "KR"
       },
@@ -16211,14 +16205,20 @@
         "country": "KR"
       },
       {
-        "code": "433330",
-        "name": "SOL 미국S&P500",
+        "code": "423920",
+        "name": "TIGER 미국필라델피아반도체레버리지(합성)",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "456880",
         "name": "ACE 미국달러SOFR금리(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "433330",
+        "name": "SOL 미국S&P500",
         "market": "ETF",
         "country": "KR"
       },
@@ -16235,6 +16235,12 @@
         "country": "KR"
       },
       {
+        "code": "091170",
+        "name": "KODEX 은행",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "385510",
         "name": "KODEX 신재생에너지액티브",
         "market": "ETF",
@@ -16243,12 +16249,6 @@
       {
         "code": "310960",
         "name": "TIGER 200TR",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "091170",
-        "name": "KODEX 은행",
         "market": "ETF",
         "country": "KR"
       },
@@ -16277,12 +16277,6 @@
         "country": "KR"
       },
       {
-        "code": "485540",
-        "name": "KODEX 미국AI테크TOP10",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "439870",
         "name": "KODEX 국고채30년액티브",
         "market": "ETF",
@@ -16295,8 +16289,8 @@
         "country": "KR"
       },
       {
-        "code": "474590",
-        "name": "WON 반도체밸류체인액티브",
+        "code": "485540",
+        "name": "KODEX 미국AI테크TOP10",
         "market": "ETF",
         "country": "KR"
       },
@@ -16313,14 +16307,20 @@
         "country": "KR"
       },
       {
-        "code": "385720",
-        "name": "TIME 코스피액티브",
+        "code": "474590",
+        "name": "WON 반도체밸류체인액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "472920",
         "name": "HK 종합채권(AA-이상)액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "385720",
+        "name": "TIME 코스피액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -16343,6 +16343,12 @@
         "country": "KR"
       },
       {
+        "code": "486830",
+        "name": "HANARO 머니마켓액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "422420",
         "name": "RISE 2차전지액티브",
         "market": "ETF",
@@ -16351,12 +16357,6 @@
       {
         "code": "463050",
         "name": "TIME K바이오액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "486830",
-        "name": "HANARO 머니마켓액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -16385,26 +16385,26 @@
         "country": "KR"
       },
       {
-        "code": "421320",
-        "name": "PLUS 우주항공",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "437080",
         "name": "KODEX 미국종합채권ESG액티브(H)",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "429000",
-        "name": "TIGER 미국S&P500배당귀족",
+        "code": "421320",
+        "name": "PLUS 우주항공",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "283580",
         "name": "KODEX 차이나CSI300",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "429000",
+        "name": "TIGER 미국S&P500배당귀족",
         "market": "ETF",
         "country": "KR"
       },
@@ -16421,32 +16421,14 @@
         "country": "KR"
       },
       {
-        "code": "471780",
-        "name": "TIGER 코리아테크액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "409820",
-        "name": "KODEX 미국나스닥100레버리지(합성 H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "414780",
         "name": "TIGER 차이나과창판STAR50(합성)",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "471760",
-        "name": "TIGER AI반도체핵심공정",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "243880",
-        "name": "TIGER 200IT레버리지",
+        "code": "471780",
+        "name": "TIGER 코리아테크액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -16457,20 +16439,38 @@
         "country": "KR"
       },
       {
+        "code": "409820",
+        "name": "KODEX 미국나스닥100레버리지(합성 H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "471760",
+        "name": "TIGER AI반도체핵심공정",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "493810",
         "name": "TIGER 미국AI빅테크10타겟데일리커버드콜",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "261260",
-        "name": "KODEX 미국달러선물인버스2X",
+        "code": "243880",
+        "name": "TIGER 200IT레버리지",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "363570",
         "name": "KODEX 장기종합채권(AA-이상)액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "261260",
+        "name": "KODEX 미국달러선물인버스2X",
         "market": "ETF",
         "country": "KR"
       },
@@ -16493,14 +16493,8 @@
         "country": "KR"
       },
       {
-        "code": "117700",
-        "name": "KODEX 건설",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "483320",
-        "name": "ACE 엔비디아밸류체인액티브",
+        "code": "251340",
+        "name": "KODEX 코스닥150선물인버스",
         "market": "ETF",
         "country": "KR"
       },
@@ -16511,14 +16505,8 @@
         "country": "KR"
       },
       {
-        "code": "251340",
-        "name": "KODEX 코스닥150선물인버스",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "498270",
-        "name": "KIWOOM 미국양자컴퓨팅",
+        "code": "117700",
+        "name": "KODEX 건설",
         "market": "ETF",
         "country": "KR"
       },
@@ -16529,20 +16517,20 @@
         "country": "KR"
       },
       {
+        "code": "483320",
+        "name": "ACE 엔비디아밸류체인액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "495230",
         "name": "KoAct 코리아밸류업액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "266160",
-        "name": "RISE 고배당",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "483340",
-        "name": "ACE 구글밸류체인액티브",
+        "code": "498270",
+        "name": "KIWOOM 미국양자컴퓨팅",
         "market": "ETF",
         "country": "KR"
       },
@@ -16553,8 +16541,8 @@
         "country": "KR"
       },
       {
-        "code": "423170",
-        "name": "SOL 글로벌AI반도체탑픽액티브",
+        "code": "266160",
+        "name": "RISE 고배당",
         "market": "ETF",
         "country": "KR"
       },
@@ -16565,20 +16553,14 @@
         "country": "KR"
       },
       {
+        "code": "483340",
+        "name": "ACE 구글밸류체인액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "483290",
         "name": "KODEX 미국배당다우존스타겟커버드콜",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "471040",
-        "name": "KoAct 글로벌AI&로봇액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "490090",
-        "name": "TIGER 미국AI빅테크10",
         "market": "ETF",
         "country": "KR"
       },
@@ -16589,14 +16571,32 @@
         "country": "KR"
       },
       {
+        "code": "423170",
+        "name": "SOL 글로벌AI반도체탑픽액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "490090",
+        "name": "TIGER 미국AI빅테크10",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "471040",
+        "name": "KoAct 글로벌AI&로봇액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "457990",
         "name": "PLUS 태양광&ESS",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "461950",
-        "name": "KODEX 2차전지핵심소재10",
+        "code": "488720",
+        "name": "WON 종합채권(AA-이상)액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -16607,8 +16607,8 @@
         "country": "KR"
       },
       {
-        "code": "488720",
-        "name": "WON 종합채권(AA-이상)액티브",
+        "code": "461950",
+        "name": "KODEX 2차전지핵심소재10",
         "market": "ETF",
         "country": "KR"
       },
@@ -16631,8 +16631,8 @@
         "country": "KR"
       },
       {
-        "code": "442320",
-        "name": "RISE 글로벌원자력",
+        "code": "237370",
+        "name": "KODEX 코리아배당성장채권혼합",
         "market": "ETF",
         "country": "KR"
       },
@@ -16643,26 +16643,14 @@
         "country": "KR"
       },
       {
-        "code": "237370",
-        "name": "KODEX 코리아배당성장채권혼합",
+        "code": "442320",
+        "name": "RISE 글로벌원자력",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "486450",
         "name": "SOL 미국AI전력인프라",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "412570",
-        "name": "TIGER 2차전지TOP10레버리지",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "233160",
-        "name": "TIGER 코스닥150 레버리지",
         "market": "ETF",
         "country": "KR"
       },
@@ -16679,8 +16667,20 @@
         "country": "KR"
       },
       {
+        "code": "412570",
+        "name": "TIGER 2차전지TOP10레버리지",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "433500",
         "name": "ACE 원자력TOP10",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "233160",
+        "name": "TIGER 코스닥150 레버리지",
         "market": "ETF",
         "country": "KR"
       },
@@ -16703,14 +16703,14 @@
         "country": "KR"
       },
       {
-        "code": "495550",
-        "name": "SOL 코리아밸류업TR",
+        "code": "438560",
+        "name": "SOL 국고채3년",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "438560",
-        "name": "SOL 국고채3년",
+        "code": "495550",
+        "name": "SOL 코리아밸류업TR",
         "market": "ETF",
         "country": "KR"
       },
@@ -16727,20 +16727,14 @@
         "country": "KR"
       },
       {
-        "code": "157500",
-        "name": "TIGER 증권",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "219480",
         "name": "KODEX 미국S&P500선물(H)",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "475310",
-        "name": "SOL 반도체후공정",
+        "code": "157500",
+        "name": "TIGER 증권",
         "market": "ETF",
         "country": "KR"
       },
@@ -16751,14 +16745,14 @@
         "country": "KR"
       },
       {
-        "code": "354500",
-        "name": "ACE 코스닥150",
+        "code": "484890",
+        "name": "SOL 머니마켓액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "484890",
-        "name": "SOL 머니마켓액티브",
+        "code": "475310",
+        "name": "SOL 반도체후공정",
         "market": "ETF",
         "country": "KR"
       },
@@ -16775,6 +16769,12 @@
         "country": "KR"
       },
       {
+        "code": "354500",
+        "name": "ACE 코스닥150",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "466930",
         "name": "SOL 자동차TOP3플러스",
         "market": "ETF",
@@ -16787,26 +16787,14 @@
         "country": "KR"
       },
       {
-        "code": "473460",
-        "name": "KODEX 미국서학개미",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "403790",
         "name": "MIDAS 코스피액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "495060",
-        "name": "TIME 코리아밸류업액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "418670",
-        "name": "TIGER 글로벌AI사이버보안",
+        "code": "473460",
+        "name": "KODEX 미국서학개미",
         "market": "ETF",
         "country": "KR"
       },
@@ -16819,6 +16807,18 @@
       {
         "code": "491230",
         "name": "PLUS 국공채머니마켓액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "495060",
+        "name": "TIME 코리아밸류업액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "418670",
+        "name": "TIGER 글로벌AI사이버보안",
         "market": "ETF",
         "country": "KR"
       },
@@ -16871,6 +16871,12 @@
         "country": "KR"
       },
       {
+        "code": "451530",
+        "name": "TIGER 국고채30년스트립액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "475050",
         "name": "ACE KPOP포커스",
         "market": "ETF",
@@ -16889,14 +16895,20 @@
         "country": "KR"
       },
       {
-        "code": "451530",
-        "name": "TIGER 국고채30년스트립액티브",
+        "code": "114820",
+        "name": "TIGER 국채3년",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "114820",
-        "name": "TIGER 국채3년",
+        "code": "139220",
+        "name": "TIGER 200 건설",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "192090",
+        "name": "TIGER 차이나CSI300",
         "market": "ETF",
         "country": "KR"
       },
@@ -16919,18 +16931,6 @@
         "country": "KR"
       },
       {
-        "code": "139220",
-        "name": "TIGER 200 건설",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "192090",
-        "name": "TIGER 차이나CSI300",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "491820",
         "name": "HANARO 전력설비투자",
         "market": "ETF",
@@ -16943,14 +16943,14 @@
         "country": "KR"
       },
       {
-        "code": "203780",
-        "name": "TIGER 미국나스닥바이오",
+        "code": "488500",
+        "name": "TIGER 미국S&P500동일가중",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "488500",
-        "name": "TIGER 미국S&P500동일가중",
+        "code": "203780",
+        "name": "TIGER 미국나스닥바이오",
         "market": "ETF",
         "country": "KR"
       },
@@ -16961,26 +16961,14 @@
         "country": "KR"
       },
       {
-        "code": "328370",
-        "name": "PLUS 코스피TR",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "309230",
         "name": "ACE 미국WideMoat동일가중",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "463680",
-        "name": "KODEX 미국S&P500테크놀로지",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "455860",
-        "name": "SOL 2차전지소부장Fn",
+        "code": "328370",
+        "name": "PLUS 코스피TR",
         "market": "ETF",
         "country": "KR"
       },
@@ -16997,8 +16985,20 @@
         "country": "KR"
       },
       {
+        "code": "463680",
+        "name": "KODEX 미국S&P500테크놀로지",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "267770",
         "name": "TIGER 200선물레버리지",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "455860",
+        "name": "SOL 2차전지소부장Fn",
         "market": "ETF",
         "country": "KR"
       },
@@ -17009,14 +17009,14 @@
         "country": "KR"
       },
       {
-        "code": "325010",
-        "name": "KODEX 성장주",
+        "code": "308620",
+        "name": "KODEX 미국10년국채선물",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "308620",
-        "name": "KODEX 미국10년국채선물",
+        "code": "325010",
+        "name": "KODEX 성장주",
         "market": "ETF",
         "country": "KR"
       },
@@ -17081,26 +17081,20 @@
         "country": "KR"
       },
       {
-        "code": "448100",
-        "name": "WON 200",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "168580",
         "name": "ACE 중국본토CSI300",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "211900",
-        "name": "KODEX 코리아배당성장",
+        "code": "448100",
+        "name": "WON 200",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "464310",
-        "name": "TIGER 글로벌AI&로보틱스 INDXX",
+        "code": "211900",
+        "name": "KODEX 코리아배당성장",
         "market": "ETF",
         "country": "KR"
       },
@@ -17113,6 +17107,12 @@
       {
         "code": "468380",
         "name": "KODEX iShares미국하이일드액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "464310",
+        "name": "TIGER 글로벌AI&로보틱스 INDXX",
         "market": "ETF",
         "country": "KR"
       },
@@ -17165,20 +17165,26 @@
         "country": "KR"
       },
       {
-        "code": "228810",
-        "name": "TIGER 미디어컨텐츠",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "372330",
         "name": "KODEX 차이나항셍테크",
         "market": "ETF",
         "country": "KR"
       },
       {
+        "code": "228810",
+        "name": "TIGER 미디어컨텐츠",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "195980",
         "name": "PLUS 신흥국MSCI(합성 H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "329660",
+        "name": "KODEX TRF5050",
         "market": "ETF",
         "country": "KR"
       },
@@ -17191,12 +17197,6 @@
       {
         "code": "326240",
         "name": "RISE IT플러스",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "329660",
-        "name": "KODEX TRF5050",
         "market": "ETF",
         "country": "KR"
       },
@@ -17237,20 +17237,14 @@
         "country": "KR"
       },
       {
-        "code": "266370",
-        "name": "KODEX IT",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "475350",
         "name": "RISE 버크셔포트폴리오TOP10",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "465610",
-        "name": "ACE 미국빅테크TOP7 Plus레버리지(합성)",
+        "code": "266370",
+        "name": "KODEX IT",
         "market": "ETF",
         "country": "KR"
       },
@@ -17267,20 +17261,26 @@
         "country": "KR"
       },
       {
+        "code": "465610",
+        "name": "ACE 미국빅테크TOP7 Plus레버리지(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "130730",
         "name": "KIWOOM 단기자금",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "359210",
-        "name": "KODEX 코스피TR",
+        "code": "292770",
+        "name": "KODEX 국채선물3년인버스",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "292770",
-        "name": "KODEX 국채선물3년인버스",
+        "code": "359210",
+        "name": "KODEX 코스피TR",
         "market": "ETF",
         "country": "KR"
       },
@@ -17345,14 +17345,20 @@
         "country": "KR"
       },
       {
+        "code": "419890",
+        "name": "KIWOOM 단기채권ESG액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "210780",
         "name": "TIGER 코스피고배당",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "419890",
-        "name": "KIWOOM 단기채권ESG액티브",
+        "code": "455960",
+        "name": "RISE 미국달러SOFR금리액티브(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -17365,12 +17371,6 @@
       {
         "code": "228800",
         "name": "TIGER 여행레저",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "455960",
-        "name": "RISE 미국달러SOFR금리액티브(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -17405,6 +17405,12 @@
         "country": "KR"
       },
       {
+        "code": "455660",
+        "name": "ACE 미국하이일드액티브(H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "495750",
         "name": "HANARO 코리아밸류업",
         "market": "ETF",
@@ -17417,26 +17423,20 @@
         "country": "KR"
       },
       {
-        "code": "455660",
-        "name": "ACE 미국하이일드액티브(H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "485690",
         "name": "RISE 미국AI밸류체인TOP3Plus",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "365040",
-        "name": "TIGER AI코리아그로스액티브",
+        "code": "476750",
+        "name": "ACE 미국30년국채엔화노출액티브(H)",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "476750",
-        "name": "ACE 미국30년국채엔화노출액티브(H)",
+        "code": "365040",
+        "name": "TIGER AI코리아그로스액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -17459,12 +17459,6 @@
         "country": "KR"
       },
       {
-        "code": "469060",
-        "name": "RISE 미국반도체NYSE",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "442560",
         "name": "RISE TDF2040액티브 적격",
         "market": "ETF",
@@ -17477,20 +17471,26 @@
         "country": "KR"
       },
       {
+        "code": "469060",
+        "name": "RISE 미국반도체NYSE",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "123310",
         "name": "TIGER 인버스",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "412770",
-        "name": "TIGER 글로벌AI플랫폼액티브",
+        "code": "275980",
+        "name": "TIGER 글로벌4차산업혁신기술(합성 H)",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "275980",
-        "name": "TIGER 글로벌4차산업혁신기술(합성 H)",
+        "code": "412770",
+        "name": "TIGER 글로벌AI플랫폼액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -17519,26 +17519,14 @@
         "country": "KR"
       },
       {
-        "code": "292190",
-        "name": "KODEX KRX300",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "490480",
-        "name": "SOL K방산",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "150460",
         "name": "TIGER 중국소비테마",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "401470",
-        "name": "KODEX 메타버스액티브",
+        "code": "292190",
+        "name": "KODEX KRX300",
         "market": "ETF",
         "country": "KR"
       },
@@ -17549,14 +17537,20 @@
         "country": "KR"
       },
       {
-        "code": "277640",
-        "name": "TIGER 코스피대형주",
+        "code": "401470",
+        "name": "KODEX 메타버스액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "453950",
-        "name": "TIGER TSMC파운드리밸류체인",
+        "code": "490480",
+        "name": "SOL K방산",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "277640",
+        "name": "TIGER 코스피대형주",
         "market": "ETF",
         "country": "KR"
       },
@@ -17573,14 +17567,14 @@
         "country": "KR"
       },
       {
-        "code": "140700",
-        "name": "KODEX 보험",
+        "code": "453950",
+        "name": "TIGER TSMC파운드리밸류체인",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "218420",
-        "name": "KODEX 미국S&P500에너지(합성)",
+        "code": "140700",
+        "name": "KODEX 보험",
         "market": "ETF",
         "country": "KR"
       },
@@ -17591,8 +17585,8 @@
         "country": "KR"
       },
       {
-        "code": "440910",
-        "name": "WON 미국우주항공방산",
+        "code": "218420",
+        "name": "KODEX 미국S&P500에너지(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -17603,20 +17597,14 @@
         "country": "KR"
       },
       {
+        "code": "440910",
+        "name": "WON 미국우주항공방산",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "475260",
         "name": "ACE 2월만기자동연장회사채AA-이상액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "316670",
-        "name": "KIWOOM 코스닥150",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "453650",
-        "name": "KODEX 미국S&P500금융",
         "market": "ETF",
         "country": "KR"
       },
@@ -17627,14 +17615,20 @@
         "country": "KR"
       },
       {
+        "code": "453650",
+        "name": "KODEX 미국S&P500금융",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "440650",
         "name": "ACE 미국달러단기채권액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "261070",
-        "name": "TIGER 코스닥150바이오테크",
+        "code": "316670",
+        "name": "KIWOOM 코스닥150",
         "market": "ETF",
         "country": "KR"
       },
@@ -17651,6 +17645,18 @@
         "country": "KR"
       },
       {
+        "code": "261070",
+        "name": "TIGER 코스닥150바이오테크",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "360140",
+        "name": "KODEX 200롱코스닥150숏선물",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "261270",
         "name": "KODEX 미국달러선물인버스",
         "market": "ETF",
@@ -17659,12 +17665,6 @@
       {
         "code": "495940",
         "name": "RISE 미국AI테크액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "360140",
-        "name": "KODEX 200롱코스닥150숏선물",
         "market": "ETF",
         "country": "KR"
       },
@@ -17717,20 +17717,32 @@
         "country": "KR"
       },
       {
-        "code": "480310",
-        "name": "TIGER 글로벌온디바이스AI",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "494840",
         "name": "TIGER 미국방산TOP10",
         "market": "ETF",
         "country": "KR"
       },
       {
+        "code": "480310",
+        "name": "TIGER 글로벌온디바이스AI",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "261220",
         "name": "KODEX WTI원유선물(H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "238720",
+        "name": "ACE 일본Nikkei225(H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "276970",
+        "name": "KODEX 미국S&P500배당귀족커버드콜(합성 H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -17747,26 +17759,8 @@
         "country": "KR"
       },
       {
-        "code": "276970",
-        "name": "KODEX 미국S&P500배당귀족커버드콜(합성 H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "238720",
-        "name": "ACE 일본Nikkei225(H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "450910",
-        "name": "SOL 코스닥150",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "278240",
-        "name": "RISE 코스닥150선물레버리지",
+        "code": "464470",
+        "name": "PLUS 미국채30년액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -17777,14 +17771,20 @@
         "country": "KR"
       },
       {
-        "code": "464470",
-        "name": "PLUS 미국채30년액티브",
+        "code": "450910",
+        "name": "SOL 코스닥150",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "204480",
         "name": "TIGER 차이나CSI300레버리지(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "278240",
+        "name": "RISE 코스닥150선물레버리지",
         "market": "ETF",
         "country": "KR"
       },
@@ -17807,26 +17807,26 @@
         "country": "KR"
       },
       {
-        "code": "183700",
-        "name": "RISE 200채권혼합50",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "322410",
         "name": "HANARO K고배당",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "401170",
-        "name": "RISE 메타버스",
+        "code": "183700",
+        "name": "RISE 200채권혼합50",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "442090",
         "name": "에셋플러스 코리아대장장이액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "401170",
+        "name": "RISE 메타버스",
         "market": "ETF",
         "country": "KR"
       },
@@ -17861,20 +17861,14 @@
         "country": "KR"
       },
       {
-        "code": "140950",
-        "name": "파워 코스피100",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "465350",
         "name": "RISE 2차전지TOP10인버스(합성)",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "434960",
-        "name": "DAISHIN K200",
+        "code": "140950",
+        "name": "파워 코스피100",
         "market": "ETF",
         "country": "KR"
       },
@@ -17891,26 +17885,26 @@
         "country": "KR"
       },
       {
+        "code": "434960",
+        "name": "DAISHIN K200",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "400970",
         "name": "TIGER Fn메타버스",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "365000",
-        "name": "TIGER 인터넷TOP10",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "473490",
-        "name": "KIWOOM 글로벌AI반도체",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "104530",
         "name": "KIWOOM 코리아고배당",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "365000",
+        "name": "TIGER 인터넷TOP10",
         "market": "ETF",
         "country": "KR"
       },
@@ -17927,8 +17921,20 @@
         "country": "KR"
       },
       {
+        "code": "473490",
+        "name": "KIWOOM 글로벌AI반도체",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "266360",
         "name": "KODEX K콘텐츠",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "248270",
+        "name": "TIGER S&P글로벌헬스케어(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -17945,8 +17951,8 @@
         "country": "KR"
       },
       {
-        "code": "248270",
-        "name": "TIGER S&P글로벌헬스케어(합성)",
+        "code": "426150",
+        "name": "WON 대한민국국고채액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -17959,12 +17965,6 @@
       {
         "code": "252400",
         "name": "RISE 200선물레버리지",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "426150",
-        "name": "WON 대한민국국고채액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18011,6 +18011,24 @@
         "country": "KR"
       },
       {
+        "code": "481340",
+        "name": "RISE 미국30년국채액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "167860",
+        "name": "KIWOOM 국고채10년레버리지",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "492500",
+        "name": "1Q 현대차그룹채권(A+이상)&국고통안",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "476260",
         "name": "HANARO 반도체핵심공정주도주",
         "market": "ETF",
@@ -18023,32 +18041,8 @@
         "country": "KR"
       },
       {
-        "code": "481340",
-        "name": "RISE 미국30년국채액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "448570",
-        "name": "FOCUS AI코리아액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "217770",
         "name": "TIGER 원유선물인버스(H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "276650",
-        "name": "RISE 글로벌테크놀로지(합성 H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "492500",
-        "name": "1Q 현대차그룹채권(A+이상)&국고통안",
         "market": "ETF",
         "country": "KR"
       },
@@ -18059,20 +18053,8 @@
         "country": "KR"
       },
       {
-        "code": "167860",
-        "name": "KIWOOM 국고채10년레버리지",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "322400",
-        "name": "HANARO e커머스",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "459560",
-        "name": "KODEX 테슬라밸류체인FactSet",
+        "code": "448570",
+        "name": "FOCUS AI코리아액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18083,14 +18065,20 @@
         "country": "KR"
       },
       {
-        "code": "407830",
-        "name": "에셋플러스 글로벌플랫폼액티브",
+        "code": "459560",
+        "name": "KODEX 테슬라밸류체인FactSet",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "304780",
-        "name": "HANARO 200선물레버리지",
+        "code": "276650",
+        "name": "RISE 글로벌테크놀로지(합성 H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "322400",
+        "name": "HANARO e커머스",
         "market": "ETF",
         "country": "KR"
       },
@@ -18101,8 +18089,14 @@
         "country": "KR"
       },
       {
-        "code": "275280",
-        "name": "KODEX 모멘텀주",
+        "code": "304780",
+        "name": "HANARO 200선물레버리지",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "407830",
+        "name": "에셋플러스 글로벌플랫폼액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18113,32 +18107,14 @@
         "country": "KR"
       },
       {
+        "code": "275280",
+        "name": "KODEX 모멘텀주",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "256440",
         "name": "ACE MSCI인도네시아(합성)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "385520",
-        "name": "KODEX 자율주행액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "487130",
-        "name": "KoAct AI인프라액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "099140",
-        "name": "KODEX 차이나H",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "476070",
-        "name": "KODEX 글로벌비만치료제TOP2 Plus",
         "market": "ETF",
         "country": "KR"
       },
@@ -18151,6 +18127,30 @@
       {
         "code": "192720",
         "name": "파워 고배당저변동성",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "476070",
+        "name": "KODEX 글로벌비만치료제TOP2 Plus",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "099140",
+        "name": "KODEX 차이나H",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "385520",
+        "name": "KODEX 자율주행액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "487130",
+        "name": "KoAct AI인프라액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18191,12 +18191,6 @@
         "country": "KR"
       },
       {
-        "code": "491830",
-        "name": "TIGER 미국AI반도체팹리스",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "437350",
         "name": "RISE 미국단기투자등급회사채액티브",
         "market": "ETF",
@@ -18215,8 +18209,14 @@
         "country": "KR"
       },
       {
-        "code": "380340",
-        "name": "ACE 코리아AI테크핵심산업",
+        "code": "491830",
+        "name": "TIGER 미국AI반도체팹리스",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "447660",
+        "name": "PLUS 애플채권혼합",
         "market": "ETF",
         "country": "KR"
       },
@@ -18227,8 +18227,8 @@
         "country": "KR"
       },
       {
-        "code": "447660",
-        "name": "PLUS 애플채권혼합",
+        "code": "380340",
+        "name": "ACE 코리아AI테크핵심산업",
         "market": "ETF",
         "country": "KR"
       },
@@ -18263,14 +18263,14 @@
         "country": "KR"
       },
       {
-        "code": "459750",
-        "name": "RISE 글로벌주식분산액티브",
+        "code": "245350",
+        "name": "TIGER 유로스탁스배당30",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "245350",
-        "name": "TIGER 유로스탁스배당30",
+        "code": "459750",
+        "name": "RISE 글로벌주식분산액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18293,6 +18293,12 @@
         "country": "KR"
       },
       {
+        "code": "415340",
+        "name": "KODEX 차이나과창판STAR50(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "395170",
         "name": "KODEX Top10동일가중",
         "market": "ETF",
@@ -18305,8 +18311,8 @@
         "country": "KR"
       },
       {
-        "code": "415340",
-        "name": "KODEX 차이나과창판STAR50(합성)",
+        "code": "471460",
+        "name": "KIWOOM 국고채30년액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18317,20 +18323,14 @@
         "country": "KR"
       },
       {
-        "code": "156080",
-        "name": "KODEX MSCI Korea",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "475070",
-        "name": "KoAct 글로벌친환경전력인프라액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "261120",
         "name": "TIGER 미국달러선물인버스2X",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "156080",
+        "name": "KODEX MSCI Korea",
         "market": "ETF",
         "country": "KR"
       },
@@ -18341,8 +18341,8 @@
         "country": "KR"
       },
       {
-        "code": "471460",
-        "name": "KIWOOM 국고채30년액티브",
+        "code": "475070",
+        "name": "KoAct 글로벌친환경전력인프라액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18353,14 +18353,8 @@
         "country": "KR"
       },
       {
-        "code": "464920",
-        "name": "PLUS 일본반도체소부장",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "153270",
-        "name": "KIWOOM 코스피100",
+        "code": "152380",
+        "name": "KODEX 국채선물10년",
         "market": "ETF",
         "country": "KR"
       },
@@ -18371,8 +18365,8 @@
         "country": "KR"
       },
       {
-        "code": "261140",
-        "name": "TIGER 우선주",
+        "code": "153270",
+        "name": "KIWOOM 코스피100",
         "market": "ETF",
         "country": "KR"
       },
@@ -18383,8 +18377,14 @@
         "country": "KR"
       },
       {
-        "code": "152380",
-        "name": "KODEX 국채선물10년",
+        "code": "261140",
+        "name": "TIGER 우선주",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "464920",
+        "name": "PLUS 일본반도체소부장",
         "market": "ETF",
         "country": "KR"
       },
@@ -18395,14 +18395,14 @@
         "country": "KR"
       },
       {
-        "code": "388280",
-        "name": "RISE K엔터&여행레저",
+        "code": "245360",
+        "name": "TIGER 차이나HSCEI",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "245360",
-        "name": "TIGER 차이나HSCEI",
+        "code": "388280",
+        "name": "RISE K엔터&여행레저",
         "market": "ETF",
         "country": "KR"
       },
@@ -18413,14 +18413,14 @@
         "country": "KR"
       },
       {
-        "code": "239660",
-        "name": "PLUS 우량회사채50",
+        "code": "477730",
+        "name": "KODEX 인도타타그룹",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "477730",
-        "name": "KODEX 인도타타그룹",
+        "code": "239660",
+        "name": "PLUS 우량회사채50",
         "market": "ETF",
         "country": "KR"
       },
@@ -18443,14 +18443,14 @@
         "country": "KR"
       },
       {
-        "code": "387270",
-        "name": "TIGER 글로벌이노베이션액티브",
+        "code": "271060",
+        "name": "KODEX 3대농산물선물(H)",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "271060",
-        "name": "KODEX 3대농산물선물(H)",
+        "code": "387270",
+        "name": "TIGER 글로벌이노베이션액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18473,6 +18473,12 @@
         "country": "KR"
       },
       {
+        "code": "451600",
+        "name": "PLUS 국고채30년액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "253290",
         "name": "RISE 헬스케어채권혼합",
         "market": "ETF",
@@ -18491,12 +18497,6 @@
         "country": "KR"
       },
       {
-        "code": "451600",
-        "name": "PLUS 국고채30년액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "479850",
         "name": "HANARO K-뷰티",
         "market": "ETF",
@@ -18509,14 +18509,14 @@
         "country": "KR"
       },
       {
-        "code": "261060",
-        "name": "TIGER 코스닥150IT",
+        "code": "277540",
+        "name": "ACE 아시아TOP50",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "277540",
-        "name": "ACE 아시아TOP50",
+        "code": "261060",
+        "name": "TIGER 코스닥150IT",
         "market": "ETF",
         "country": "KR"
       },
@@ -18533,14 +18533,14 @@
         "country": "KR"
       },
       {
-        "code": "139250",
-        "name": "TIGER 200 에너지화학",
+        "code": "475270",
+        "name": "ACE 5월만기자동연장회사채AA-이상액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "475270",
-        "name": "ACE 5월만기자동연장회사채AA-이상액티브",
+        "code": "139250",
+        "name": "TIGER 200 에너지화학",
         "market": "ETF",
         "country": "KR"
       },
@@ -18551,14 +18551,32 @@
         "country": "KR"
       },
       {
+        "code": "437070",
+        "name": "KODEX 아시아달러채권ESG플러스액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "364990",
         "name": "TIGER 게임TOP10",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "437070",
-        "name": "KODEX 아시아달러채권ESG플러스액티브",
+        "code": "414270",
+        "name": "ACE 글로벌자율주행액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "213630",
+        "name": "PLUS 미국다우존스고배당주(합성 H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "292500",
+        "name": "SOL KRX300",
         "market": "ETF",
         "country": "KR"
       },
@@ -18575,32 +18593,8 @@
         "country": "KR"
       },
       {
-        "code": "213630",
-        "name": "PLUS 미국다우존스고배당주(합성 H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "414270",
-        "name": "ACE 글로벌자율주행액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "292500",
-        "name": "SOL KRX300",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "379790",
         "name": "RISE 유로스탁스50(H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "292160",
-        "name": "TIGER KRX300",
         "market": "ETF",
         "country": "KR"
       },
@@ -18611,8 +18605,8 @@
         "country": "KR"
       },
       {
-        "code": "460660",
-        "name": "RISE 미국S&P배당킹",
+        "code": "292160",
+        "name": "TIGER KRX300",
         "market": "ETF",
         "country": "KR"
       },
@@ -18623,14 +18617,14 @@
         "country": "KR"
       },
       {
-        "code": "371450",
-        "name": "TIGER 글로벌클라우드컴퓨팅INDXX",
+        "code": "460660",
+        "name": "RISE 미국S&P배당킹",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "464600",
-        "name": "SOL 자동차소부장Fn",
+        "code": "371450",
+        "name": "TIGER 글로벌클라우드컴퓨팅INDXX",
         "market": "ETF",
         "country": "KR"
       },
@@ -18653,6 +18647,12 @@
         "country": "KR"
       },
       {
+        "code": "464600",
+        "name": "SOL 자동차소부장Fn",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "457690",
         "name": "KODEX 33-06 국고채액티브",
         "market": "ETF",
@@ -18665,8 +18665,8 @@
         "country": "KR"
       },
       {
-        "code": "461450",
-        "name": "KODEX 코스닥글로벌",
+        "code": "364690",
+        "name": "KODEX 혁신기술테마액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18677,14 +18677,8 @@
         "country": "KR"
       },
       {
-        "code": "364690",
-        "name": "KODEX 혁신기술테마액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "304770",
-        "name": "HANARO 코스닥150",
+        "code": "461450",
+        "name": "KODEX 코스닥글로벌",
         "market": "ETF",
         "country": "KR"
       },
@@ -18707,20 +18701,14 @@
         "country": "KR"
       },
       {
+        "code": "304770",
+        "name": "HANARO 코스닥150",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "375760",
         "name": "HANARO 탄소효율그린뉴딜",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "433220",
-        "name": "에셋플러스 글로벌대장장이액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "468370",
-        "name": "KODEX iShares미국인플레이션국채액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18731,14 +18719,20 @@
         "country": "KR"
       },
       {
-        "code": "195920",
-        "name": "TIGER 일본TOPIX(합성 H)",
+        "code": "468370",
+        "name": "KODEX iShares미국인플레이션국채액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "169950",
-        "name": "KODEX 차이나A50",
+        "code": "433220",
+        "name": "에셋플러스 글로벌대장장이액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "195920",
+        "name": "TIGER 일본TOPIX(합성 H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -18749,26 +18743,8 @@
         "country": "KR"
       },
       {
-        "code": "108590",
-        "name": "TREX 200",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "152500",
-        "name": "ACE 레버리지",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "236350",
-        "name": "TIGER 인도니프티50레버리지(합성)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "416090",
-        "name": "ACE 중국과창판STAR50",
+        "code": "169950",
+        "name": "KODEX 차이나A50",
         "market": "ETF",
         "country": "KR"
       },
@@ -18779,8 +18755,14 @@
         "country": "KR"
       },
       {
-        "code": "485810",
-        "name": "TIME 글로벌바이오액티브",
+        "code": "108590",
+        "name": "TREX 200",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "236350",
+        "name": "TIGER 인도니프티50레버리지(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -18791,20 +18773,20 @@
         "country": "KR"
       },
       {
-        "code": "404120",
-        "name": "TIME K신재생에너지액티브",
+        "code": "416090",
+        "name": "ACE 중국과창판STAR50",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "494420",
-        "name": "PLUS 미국배당증가성장주데일리커버드콜",
+        "code": "152500",
+        "name": "ACE 레버리지",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "469160",
-        "name": "ACE 일본반도체",
+        "code": "485810",
+        "name": "TIME 글로벌바이오액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -18815,8 +18797,26 @@
         "country": "KR"
       },
       {
+        "code": "494420",
+        "name": "PLUS 미국배당증가성장주데일리커버드콜",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "404120",
+        "name": "TIME K신재생에너지액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "265690",
         "name": "ACE 러시아MSCI(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "469160",
+        "name": "ACE 일본반도체",
         "market": "ETF",
         "country": "KR"
       },
@@ -18833,12 +18833,6 @@
         "country": "KR"
       },
       {
-        "code": "289040",
-        "name": "KODEX MSCI KOREA ESG유니버설",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "404260",
         "name": "KODEX 기후변화솔루션",
         "market": "ETF",
@@ -18851,20 +18845,14 @@
         "country": "KR"
       },
       {
+        "code": "289040",
+        "name": "KODEX MSCI KOREA ESG유니버설",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "332620",
         "name": "PLUS 미국장기우량회사채",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "385600",
-        "name": "ACE 2차전지&친환경차액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "411540",
-        "name": "SOL 200 Top10",
         "market": "ETF",
         "country": "KR"
       },
@@ -18875,8 +18863,8 @@
         "country": "KR"
       },
       {
-        "code": "461900",
-        "name": "PLUS 미국테크TOP10",
+        "code": "411540",
+        "name": "SOL 200 Top10",
         "market": "ETF",
         "country": "KR"
       },
@@ -18889,6 +18877,18 @@
       {
         "code": "114460",
         "name": "ACE 국고채3년",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "385600",
+        "name": "ACE 2차전지&친환경차액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "461900",
+        "name": "PLUS 미국테크TOP10",
         "market": "ETF",
         "country": "KR"
       },
@@ -18941,6 +18941,18 @@
         "country": "KR"
       },
       {
+        "code": "228820",
+        "name": "TIGER KTOP30",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "432840",
+        "name": "HANARO 미국S&P500",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "381560",
         "name": "HANARO Fn전기&수소차",
         "market": "ETF",
@@ -18953,26 +18965,14 @@
         "country": "KR"
       },
       {
-        "code": "360150",
-        "name": "KODEX 코스닥150롱코스피200숏선물",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "229720",
         "name": "KODEX KTOP30",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "228820",
-        "name": "TIGER KTOP30",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "432840",
-        "name": "HANARO 미국S&P500",
+        "code": "360150",
+        "name": "KODEX 코스닥150롱코스피200숏선물",
         "market": "ETF",
         "country": "KR"
       },
@@ -18989,14 +18989,14 @@
         "country": "KR"
       },
       {
-        "code": "438900",
-        "name": "HANARO Fn K-푸드",
+        "code": "227830",
+        "name": "PLUS 코스피",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "227830",
-        "name": "PLUS 코스피",
+        "code": "438900",
+        "name": "HANARO Fn K-푸드",
         "market": "ETF",
         "country": "KR"
       },
@@ -19013,6 +19013,12 @@
         "country": "KR"
       },
       {
+        "code": "409810",
+        "name": "KODEX 미국나스닥100선물인버스(H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "438320",
         "name": "TIGER 차이나항셍테크레버리지(합성 H)",
         "market": "ETF",
@@ -19021,12 +19027,6 @@
       {
         "code": "289260",
         "name": "TIGER MSCI KOREA ESG리더스",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "409810",
-        "name": "KODEX 미국나스닥100선물인버스(H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19043,14 +19043,14 @@
         "country": "KR"
       },
       {
-        "code": "456680",
-        "name": "TIGER 차이나전기차레버리지(합성)",
+        "code": "104520",
+        "name": "KIWOOM 블루칩",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "104520",
-        "name": "KIWOOM 블루칩",
+        "code": "456680",
+        "name": "TIGER 차이나전기차레버리지(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19061,14 +19061,8 @@
         "country": "KR"
       },
       {
-        "code": "225060",
-        "name": "TIGER 이머징마켓MSCI레버리지(합성 H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "461910",
-        "name": "PLUS 미국테크TOP10레버리지(합성)",
+        "code": "391670",
+        "name": "HK 베스트일레븐액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -19079,20 +19073,20 @@
         "country": "KR"
       },
       {
-        "code": "391670",
-        "name": "HK 베스트일레븐액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "363510",
         "name": "SOL KIS단기통안채",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "387280",
-        "name": "TIGER 퓨처모빌리티액티브",
+        "code": "461910",
+        "name": "PLUS 미국테크TOP10레버리지(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "225060",
+        "name": "TIGER 이머징마켓MSCI레버리지(합성 H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19111,6 +19105,12 @@
       {
         "code": "410870",
         "name": "TIME K컬처액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "387280",
+        "name": "TIGER 퓨처모빌리티액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -19139,12 +19139,6 @@
         "country": "KR"
       },
       {
-        "code": "413930",
-        "name": "WON AI ESG액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "131890",
         "name": "ACE 삼성그룹동일가중",
         "market": "ETF",
@@ -19157,14 +19151,20 @@
         "country": "KR"
       },
       {
+        "code": "269370",
+        "name": "TIGER S&P글로벌인프라(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "404650",
         "name": "SOL KRX기후변화솔루션",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "269370",
-        "name": "TIGER S&P글로벌인프라(합성)",
+        "code": "413930",
+        "name": "WON AI ESG액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -19181,20 +19181,14 @@
         "country": "KR"
       },
       {
-        "code": "332610",
-        "name": "PLUS 미국단기회사채(AAA~A)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "244620",
         "name": "KODEX 모멘텀Plus",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "300610",
-        "name": "TIGER K게임",
+        "code": "332610",
+        "name": "PLUS 미국단기회사채(AAA~A)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19205,26 +19199,14 @@
         "country": "KR"
       },
       {
+        "code": "300610",
+        "name": "TIGER K게임",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "137610",
         "name": "TIGER 농산물선물Enhanced(H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "373490",
-        "name": "KODEX 코리아혁신성장액티브",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "489860",
-        "name": "KIWOOM 글로벌전력GRID인프라",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "435550",
-        "name": "KIWOOM TDF2050액티브 적격",
         "market": "ETF",
         "country": "KR"
       },
@@ -19235,14 +19217,32 @@
         "country": "KR"
       },
       {
-        "code": "400570",
-        "name": "KODEX 유럽탄소배출권선물ICE(H)",
+        "code": "435550",
+        "name": "KIWOOM TDF2050액티브 적격",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "496130",
         "name": "TRUSTON 코리아밸류업액티브",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "400570",
+        "name": "KODEX 유럽탄소배출권선물ICE(H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "489860",
+        "name": "KIWOOM 글로벌전력GRID인프라",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "373490",
+        "name": "KODEX 코리아혁신성장액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -19307,6 +19307,12 @@
         "country": "KR"
       },
       {
+        "code": "237440",
+        "name": "TIGER 경기방어채권혼합",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "487910",
         "name": "ACE 인도컨슈머파워액티브",
         "market": "ETF",
@@ -19319,20 +19325,8 @@
         "country": "KR"
       },
       {
-        "code": "237440",
-        "name": "TIGER 경기방어채권혼합",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "102960",
         "name": "KODEX 기계장비",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "181480",
-        "name": "ACE 미국부동산리츠(합성 H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19343,14 +19337,20 @@
         "country": "KR"
       },
       {
-        "code": "166400",
-        "name": "TIGER 200커버드콜OTM",
+        "code": "181480",
+        "name": "ACE 미국부동산리츠(합성 H)",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "460270",
         "name": "KIWOOM 미국달러SOFR금리액티브(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "166400",
+        "name": "TIGER 200커버드콜OTM",
         "market": "ETF",
         "country": "KR"
       },
@@ -19367,8 +19367,8 @@
         "country": "KR"
       },
       {
-        "code": "446700",
-        "name": "RISE 배터리 리사이클링",
+        "code": "497510",
+        "name": "ACE 글로벌빅파마",
         "market": "ETF",
         "country": "KR"
       },
@@ -19379,8 +19379,8 @@
         "country": "KR"
       },
       {
-        "code": "497510",
-        "name": "ACE 글로벌빅파마",
+        "code": "446700",
+        "name": "RISE 배터리 리사이클링",
         "market": "ETF",
         "country": "KR"
       },
@@ -19397,14 +19397,14 @@
         "country": "KR"
       },
       {
-        "code": "498050",
-        "name": "HANARO 바이오코리아액티브",
+        "code": "230480",
+        "name": "KIWOOM 미국달러선물인버스2X",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "230480",
-        "name": "KIWOOM 미국달러선물인버스2X",
+        "code": "498050",
+        "name": "HANARO 바이오코리아액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -19421,12 +19421,6 @@
         "country": "KR"
       },
       {
-        "code": "461580",
-        "name": "TIGER 코스닥글로벌",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "280920",
         "name": "PLUS 주도업종",
         "market": "ETF",
@@ -19439,14 +19433,8 @@
         "country": "KR"
       },
       {
-        "code": "270800",
-        "name": "RISE KQ고배당",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "266390",
-        "name": "KODEX 경기소비재",
+        "code": "461580",
+        "name": "TIGER 코스닥글로벌",
         "market": "ETF",
         "country": "KR"
       },
@@ -19457,14 +19445,20 @@
         "country": "KR"
       },
       {
-        "code": "487750",
-        "name": "BNK 온디바이스AI",
+        "code": "266390",
+        "name": "KODEX 경기소비재",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "140570",
         "name": "RISE 수출주",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "487750",
+        "name": "BNK 온디바이스AI",
         "market": "ETF",
         "country": "KR"
       },
@@ -19481,8 +19475,8 @@
         "country": "KR"
       },
       {
-        "code": "215620",
-        "name": "HK S&P코리아로우볼",
+        "code": "270800",
+        "name": "RISE KQ고배당",
         "market": "ETF",
         "country": "KR"
       },
@@ -19493,14 +19487,14 @@
         "country": "KR"
       },
       {
-        "code": "494180",
-        "name": "TIME 글로벌소비트렌드액티브",
+        "code": "215620",
+        "name": "HK S&P코리아로우볼",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "310080",
-        "name": "RISE 중국MSCI China(H)",
+        "code": "494180",
+        "name": "TIME 글로벌소비트렌드액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -19517,20 +19511,26 @@
         "country": "KR"
       },
       {
+        "code": "310080",
+        "name": "RISE 중국MSCI China(H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "117690",
         "name": "TIGER 차이나항셍30",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "482030",
-        "name": "KoAct 반도체&2차전지핵심소재액티브",
+        "code": "399580",
+        "name": "RISE 글로벌클린에너지",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "399580",
-        "name": "RISE 글로벌클린에너지",
+        "code": "482030",
+        "name": "KoAct 반도체&2차전지핵심소재액티브",
         "market": "ETF",
         "country": "KR"
       },
@@ -19547,8 +19547,8 @@
         "country": "KR"
       },
       {
-        "code": "466810",
-        "name": "BNK 2차전지양극재",
+        "code": "371870",
+        "name": "ACE 차이나항셍테크",
         "market": "ETF",
         "country": "KR"
       },
@@ -19559,14 +19559,20 @@
         "country": "KR"
       },
       {
-        "code": "371870",
-        "name": "ACE 차이나항셍테크",
+        "code": "466810",
+        "name": "BNK 2차전지양극재",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "301400",
         "name": "PLUS 코스닥150",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "451670",
+        "name": "RISE 국채30년레버리지(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19579,12 +19585,6 @@
       {
         "code": "419420",
         "name": "KODEX 미국클린에너지나스닥",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "451670",
-        "name": "RISE 국채30년레버리지(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19631,6 +19631,12 @@
         "country": "KR"
       },
       {
+        "code": "435530",
+        "name": "KIWOOM TDF2030액티브 적격",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "381570",
         "name": "HANARO Fn친환경에너지",
         "market": "ETF",
@@ -19645,12 +19651,6 @@
       {
         "code": "375270",
         "name": "RISE 글로벌데이터센터리츠(합성)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "435530",
-        "name": "KIWOOM TDF2030액티브 적격",
         "market": "ETF",
         "country": "KR"
       },
@@ -19685,12 +19685,6 @@
         "country": "KR"
       },
       {
-        "code": "449680",
-        "name": "TIGER 한중전기차(합성)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "277650",
         "name": "TIGER 코스피중형주",
         "market": "ETF",
@@ -19699,6 +19693,12 @@
       {
         "code": "139660",
         "name": "KIWOOM 미국달러선물인버스",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "449680",
+        "name": "TIGER 한중전기차(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19715,14 +19715,14 @@
         "country": "KR"
       },
       {
-        "code": "253280",
-        "name": "RISE 헬스케어",
+        "code": "483020",
+        "name": "KIWOOM 의료AI",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "483020",
-        "name": "KIWOOM 의료AI",
+        "code": "253280",
+        "name": "RISE 헬스케어",
         "market": "ETF",
         "country": "KR"
       },
@@ -19739,14 +19739,14 @@
         "country": "KR"
       },
       {
-        "code": "371150",
-        "name": "RISE 차이나항셍테크",
+        "code": "400590",
+        "name": "SOL 글로벌탄소배출권선물ICE(합성)",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "400590",
-        "name": "SOL 글로벌탄소배출권선물ICE(합성)",
+        "code": "371150",
+        "name": "RISE 차이나항셍테크",
         "market": "ETF",
         "country": "KR"
       },
@@ -19763,14 +19763,14 @@
         "country": "KR"
       },
       {
-        "code": "437370",
-        "name": "RISE 글로벌농업경제",
+        "code": "395750",
+        "name": "PLUS ESG가치주액티브",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "395750",
-        "name": "PLUS ESG가치주액티브",
+        "code": "437370",
+        "name": "RISE 글로벌농업경제",
         "market": "ETF",
         "country": "KR"
       },
@@ -19805,14 +19805,14 @@
         "country": "KR"
       },
       {
-        "code": "139290",
-        "name": "TIGER 200 경기소비재",
+        "code": "404540",
+        "name": "TIGER KRX기후변화솔루션",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "404540",
-        "name": "TIGER KRX기후변화솔루션",
+        "code": "139290",
+        "name": "TIGER 200 경기소비재",
         "market": "ETF",
         "country": "KR"
       },
@@ -19829,14 +19829,14 @@
         "country": "KR"
       },
       {
-        "code": "267450",
-        "name": "RISE 미국장기국채선물인버스(H)",
+        "code": "250780",
+        "name": "TIGER 코스닥150선물인버스",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "307510",
-        "name": "TIGER 의료기기",
+        "code": "267450",
+        "name": "RISE 미국장기국채선물인버스(H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19847,14 +19847,8 @@
         "country": "KR"
       },
       {
-        "code": "250780",
-        "name": "TIGER 코스닥150선물인버스",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "476310",
-        "name": "RISE 글로벌비만산업TOP2+",
+        "code": "307510",
+        "name": "TIGER 의료기기",
         "market": "ETF",
         "country": "KR"
       },
@@ -19865,8 +19859,8 @@
         "country": "KR"
       },
       {
-        "code": "450180",
-        "name": "KODEX 한중전기차(합성)",
+        "code": "476310",
+        "name": "RISE 글로벌비만산업TOP2+",
         "market": "ETF",
         "country": "KR"
       },
@@ -19877,14 +19871,14 @@
         "country": "KR"
       },
       {
-        "code": "227570",
-        "name": "TIGER 우량가치",
+        "code": "450180",
+        "name": "KODEX 한중전기차(합성)",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "238670",
-        "name": "PLUS 스마트베타Quality채권혼합",
+        "code": "227570",
+        "name": "TIGER 우량가치",
         "market": "ETF",
         "country": "KR"
       },
@@ -19895,20 +19889,8 @@
         "country": "KR"
       },
       {
-        "code": "291890",
-        "name": "KODEX MSCI EM선물(H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "291630",
-        "name": "KIWOOM 코스닥150선물레버리지",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "401590",
-        "name": "HANARO 글로벌탄소배출권선물ICE(합성)",
+        "code": "238670",
+        "name": "PLUS 스마트베타Quality채권혼합",
         "market": "ETF",
         "country": "KR"
       },
@@ -19919,8 +19901,26 @@
         "country": "KR"
       },
       {
+        "code": "291890",
+        "name": "KODEX MSCI EM선물(H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "401590",
+        "name": "HANARO 글로벌탄소배출권선물ICE(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "498610",
         "name": "RISE 인도디지털성장",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "291630",
+        "name": "KIWOOM 코스닥150선물레버리지",
         "market": "ETF",
         "country": "KR"
       },
@@ -19937,14 +19937,14 @@
         "country": "KR"
       },
       {
-        "code": "267440",
-        "name": "RISE 미국장기국채선물(H)",
+        "code": "429740",
+        "name": "PLUS K리츠",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "429740",
-        "name": "PLUS K리츠",
+        "code": "267440",
+        "name": "RISE 미국장기국채선물(H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -19997,6 +19997,12 @@
         "country": "KR"
       },
       {
+        "code": "219900",
+        "name": "ACE 중국본토CSI300레버리지(합성)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
         "code": "390400",
         "name": "KODEX 미국스마트모빌리티S&P",
         "market": "ETF",
@@ -20005,12 +20011,6 @@
       {
         "code": "225030",
         "name": "TIGER 미국S&P500선물인버스(H)",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
-        "code": "219900",
-        "name": "ACE 중국본토CSI300레버리지(합성)",
         "market": "ETF",
         "country": "KR"
       },
@@ -20051,8 +20051,8 @@
         "country": "KR"
       },
       {
-        "code": "427120",
-        "name": "RISE AI플랫폼",
+        "code": "491630",
+        "name": "RISE 미국반도체인버스(합성 H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -20063,8 +20063,8 @@
         "country": "KR"
       },
       {
-        "code": "491630",
-        "name": "RISE 미국반도체인버스(합성 H)",
+        "code": "427120",
+        "name": "RISE AI플랫폼",
         "market": "ETF",
         "country": "KR"
       },
@@ -20075,8 +20075,8 @@
         "country": "KR"
       },
       {
-        "code": "315270",
-        "name": "TIGER 200커뮤니케이션서비스",
+        "code": "267490",
+        "name": "RISE 미국장기국채선물레버리지(합성 H)",
         "market": "ETF",
         "country": "KR"
       },
@@ -20093,8 +20093,8 @@
         "country": "KR"
       },
       {
-        "code": "267490",
-        "name": "RISE 미국장기국채선물레버리지(합성 H)",
+        "code": "315270",
+        "name": "TIGER 200커뮤니케이션서비스",
         "market": "ETF",
         "country": "KR"
       },
@@ -20117,20 +20117,14 @@
         "country": "KR"
       },
       {
-        "code": "227550",
-        "name": "TIGER 200 산업재",
-        "market": "ETF",
-        "country": "KR"
-      },
-      {
         "code": "145670",
         "name": "ACE 인버스",
         "market": "ETF",
         "country": "KR"
       },
       {
-        "code": "334700",
-        "name": "RISE 팔라듐선물인버스(H)",
+        "code": "227550",
+        "name": "TIGER 200 산업재",
         "market": "ETF",
         "country": "KR"
       },
@@ -20141,14 +20135,20 @@
         "country": "KR"
       },
       {
-        "code": "306530",
-        "name": "HANARO 코스닥150선물레버리지",
+        "code": "334700",
+        "name": "RISE 팔라듐선물인버스(H)",
         "market": "ETF",
         "country": "KR"
       },
       {
         "code": "280940",
         "name": "KODEX 골드선물인버스(H)",
+        "market": "ETF",
+        "country": "KR"
+      },
+      {
+        "code": "306530",
+        "name": "HANARO 코스닥150선물레버리지",
         "market": "ETF",
         "country": "KR"
       },
