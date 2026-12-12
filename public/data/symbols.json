@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-11T13:11:12.488289",
+  "generated_at": "2026-12-12T08:33:59.162141",
   "korea": {
     "count": 3364,
     "stocks": [
@@ -20191,7 +20191,7 @@
     ]
   },
   "us": {
-    "count": 31212,
+    "count": 31208,
     "stocks": [
       {
         "code": "CROOF",
@@ -238468,34 +238468,6 @@
         "type": "Common Stock"
       },
       {
-        "code": "ALIS",
-        "name": "ALIS",
-        "market": "NASDAQ",
-        "country": "US",
-        "type": "Common Stock"
-      },
-      {
-        "code": "ALISR",
-        "name": "ALISR",
-        "market": "NASDAQ",
-        "country": "US",
-        "type": "Common Stock"
-      },
-      {
-        "code": "ALISU",
-        "name": "ALISU",
-        "market": "NASDAQ",
-        "country": "US",
-        "type": "Common Stock"
-      },
-      {
-        "code": "INV",
-        "name": "INV",
-        "market": "NASDAQ",
-        "country": "US",
-        "type": "Common Stock"
-      },
-      {
         "code": "I",
         "name": "I",
         "market": "NYSE",
@@ -238679,5 +238651,5 @@
       }
     ]
   },
-  "total": 34576
+  "total": 34572
 }
